@@ -23,7 +23,7 @@ MATH_NOTE = (
 METHODS_MARKDOWN = """
 | Strategie | Regel | Parameter |
 |---|---|---|
-| Gier | Jahr für Jahr, Beet für Beet das Gemüse mit dem größten Zugewinn (Ertrag mit Vorfrucht minus Überangebot), das die Anbaupause einhält | keiner |
+| Gier | Greedy-Heuristik: Jahr für Jahr, Beet für Beet das Gemüse mit dem größten Zugewinn (Ertrag mit Vorfrucht minus Überangebot), das die Anbaupause einhält | keiner |
 | Gängige Fünfjahresfolge | Nachtschatten, Kohl, Wurzelgemüse, Zwiebel, Hülsenfrucht, Beet $b$ um $b$ Jahre verschoben | keiner (nur zulässig, wenn alle Pausen höchstens vier Jahre sind) |
 | Beste feste Folge | alle Folgen ohne Wiederholung der Länge $L$ (3 bis 7) aufgezählt, Anbaupause geprüft (bei Pausen von vier Jahren bleiben die Längen ab fünf), über alle Beete und Jahre bewertet; Beete um je ein Jahr verschoben | Länge $L$: die Tabelle zeigt die beste Länge |
 | Rollierend | $h$ Jahre vorausplanen (exakt, mit Vorfrucht und Anbaupause-Vorgeschichte), nur das erste Jahr festschreiben | Horizont $h$ (Regler) |

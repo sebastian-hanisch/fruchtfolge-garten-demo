@@ -69,7 +69,7 @@ with st.container(key="kopf"):
     st.title("🥕 Fruchtfolge im Gemüsegarten")
 st.markdown(
     """
-Welches Gemüse gehört wohin, wenn dieselbe Familie erst nach **Jahren Anbaupause** auf dasselbe Beet zurück darf und die **Vorfrucht** den Ertrag der nächsten Kultur verändert? Die Demo vergleicht **Gier** (jedes Jahr das beste zulässige Gemüse), **feste Folgen** und das **Optimum** und fragt: Wie viel verliert die Gier, wie wichtig ist die **Reihenfolge**, und passt die **Beetzahl** zur Folgenlänge? Für ein einzelnes Beet rechnet sie außerdem den **Dauerzyklus** (Karp).
+Welches Gemüse gehört wohin, wenn dieselbe Familie erst nach **Jahren Anbaupause** auf dasselbe Beet zurück darf und die **Vorfrucht** den Ertrag der nächsten Kultur verändert? Die Demo vergleicht **Gier** (Greedy-Heuristik: jedes Jahr das beste zulässige Gemüse), **feste Folgen** und das **Optimum** und fragt: Wie viel verliert die Gier, wie wichtig ist die **Reihenfolge**, und passt die **Beetzahl** zur Folgenlänge? Für ein einzelnes Beet rechnet sie außerdem den **Dauerzyklus** (Karp).
 
 Erträge, Vorfrucht-Faktoren und Überangebot sind **Annahmen**, die Anbaupausen folgen einem Merkblatt (Modellrechnung, keine Anbauempfehlung). Direkt darunter erklärt der Expander **💬 In einfachen Worten** das Ganze ohne Formeln. Weiter unten: die **Kernfragen**, dann die Expander **🔧 Wie wir das erreichen – vollständiger Methodenvergleich**, **📐 Mathematische Formulierung** und **⚠️ Annahmen, Grenzen und bekannte Probleme**.
 """
@@ -109,7 +109,7 @@ with st.sidebar:
     kohl = st.slider("Anbaupause Kohl (Jahre)", *bounds("kohl_slider"), key="kohl_slider", help="Merkblatt: 4 bis 5 Jahre; Suchtreffer nennen bis zu sechs (nicht geprüft).")
     st.markdown("**Rollierende Strategie**")
     horizon = st.slider("Planungshorizont (Jahre)", *bounds("horizon_slider"), key="horizon_slider",
-                        help="Wie viele Jahre die rollierende Strategie vorausplant, bevor sie das erste Jahr festschreibt.")
+                        help="Wie viele Jahre die rollierende Strategie (Rolling Horizon) vorausplant, bevor sie das erste Jahr festschreibt.")
 
 sync_query_params({
     "beds_slider": int(beds), "years_slider": int(years), "strength_slider": float(strength), "sat_slider": float(sat),
