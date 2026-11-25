@@ -1,7 +1,6 @@
 # Fruchtfolge im Gemüsegarten: Reihenfolge, Beetzahl und die Gier – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-fruchtfolge-garten-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-fruchtfolge-garten-demo.streamlit.app/)**
 
 Fall-Demo für die Website „Sebastian Hanisch – Operations Research und Machine Learning“ (`demos.html`). Ein Gemüsegarten mit 2 bis 6 gleichen Beeten und 6 bis 24 Jahren Planungszeit; je Beet und Jahr stehen sieben Optionen zur Wahl (Kohl, Nachtschatten, Kürbis, Wurzelgemüse, Zwiebel, Hülsenfrucht, Gründüngung). Dieselbe Familie darf erst nach einer **Anbaupause** auf dasselbe Beet zurück, die **Vorfrucht** verändert den Ertrag der nächsten Kultur, und ein weiteres Beet derselben Familie im selben Jahr bringt weniger (**Überangebot**). Verglichen werden **Gier** (jedes Jahr und Beet das beste zulässige Gemüse), **feste Folgen** (die gängige Fünfjahresfolge und die beste feste Folge je Länge), eine **rollierende** Strategie (Rolling Horizon: wenige Jahre vorausplanen) und das **Optimum** (gemischt-ganzzahliges Programm). Für ein einzelnes Beet rechnet die Demo außerdem den **Dauerzyklus** (Zyklus mit dem größten mittleren Ertrag, Karp) und ein vorgerechnetes **Raster Beetzahl × Vorfrucht-Stärke**. Ein Tab „Von Hand“ rechnet eine Mini-Instanz in exakten Brüchen.
 
