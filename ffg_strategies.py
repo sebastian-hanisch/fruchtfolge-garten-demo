@@ -53,7 +53,7 @@ def sequence_allowed(seq, pauses):
 
 
 def usual_plan(g):
-    """Gängige Folge (Annahme): die Vierfelder-Gartenregel (zwei Starkzehrer, Mittelzehrer, Hülsenfrucht) um ein Feld verlängert: Nachtschatten, Kohl,
+    """Gängige Folge (Annahme): eine Vierfelder-Folge (zwei Starkzehrer, Mittelzehrer, Hülsenfrucht) um ein Feld verlängert: Nachtschatten, Kohl,
     Wurzelgemüse, Zwiebel, Hülsenfrucht; None, wenn eine Pause länger als vier Jahre ist (die Folge hat fünf Jahre)."""
     if not sequence_allowed(C.USUAL_ORDER, g.pauses):
         return None

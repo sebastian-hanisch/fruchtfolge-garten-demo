@@ -9,9 +9,9 @@ NF = len(FAM)
 GRUEN = 6                                   # Index der Gründüngung (keine Anbaupause, kein Ertrag)
 BASE = (10.0, 12.0, 8.0, 7.0, 6.0, 5.0, 0.0)  # Basisertrag je Beet und Jahr (erfundene Einheiten)
 ZEHRER = ("stark", "stark", "stark", "mittel", "mittel", "sammler", "sammler")
-PAUSE_LOW = (4, 4, 4, 4, 4, 3, 1)           # Jahre ohne die Familie; Merkblatt, unteres Ende der Spannen (Kreuzblütler 4–5, Nachtschatten 4, Kürbis 4–5, Möhre 4–5, Lauch 4, Hülsenfrüchte 3–4)
+PAUSE_LOW = (4, 4, 4, 4, 4, 3, 1)           # Jahre ohne die Familie; Merkblatt, unteres Ende der Spannen (Kreuzblütler 4–5, Nachtschatten 4, Kürbis 4–5, Möhre 4–5, Lauch 4, Bohne 3–4; Erbse 5–6 wird nicht gerechnet)
 PAUSE_HIGH = (5, 4, 5, 5, 4, 4, 1)          # Merkblatt, oberes Ende
-USUAL_ORDER = (1, 0, 3, 4, 5)               # gängige Vierfelder-Gartenregel um ein Feld verlängert (Annahme): Nachtschatten, Kohl, Wurzelgemüse, Zwiebel, Hülsenfrucht
+USUAL_ORDER = (1, 0, 3, 4, 5)               # angenommene Vierfelder-Folge, um ein Feld verlängert: Nachtschatten, Kohl, Wurzelgemüse, Zwiebel, Hülsenfrucht
 
 # Regler: Minimum, Maximum, Standard
 BEDS_MIN, BEDS_MAX, DEFAULT_BEDS = 2, 6, 4

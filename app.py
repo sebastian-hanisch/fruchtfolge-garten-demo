@@ -106,7 +106,7 @@ with st.sidebar:
     st.markdown("**Anbaupausen**")
     pause_set = st.radio("Pausen der übrigen Familien", [C.PAUSE_LOWER, C.PAUSE_UPPER], key="pause_radio", format_func=PAUSE_NAMES.get,
                          help="Spannen des Merkblatts: unteres Ende Nachtschatten 4, Kürbis 4, Wurzelgemüse 4, Zwiebel 4, Hülsenfrucht 3; oberes Ende 4 / 5 / 5 / 4 / 4.")
-    kohl = st.slider("Anbaupause Kohl (Jahre)", *bounds("kohl_slider"), key="kohl_slider", help="Merkblatt: 4 bis 5 Jahre; Suchtreffer nennen bis zu sechs (nicht geprüft).")
+    kohl = st.slider("Anbaupause Kohl (Jahre)", *bounds("kohl_slider"), key="kohl_slider", help="Merkblatt: 4 bis 5 Jahre; auf von Kohlhernie gefährdeten Flächen noch länger.")
     st.markdown("**Rollierende Strategie**")
     horizon = st.slider("Planungshorizont (Jahre)", *bounds("horizon_slider"), key="horizon_slider",
                         help="Wie viele Jahre die rollierende Strategie (Rolling Horizon) vorausplant, bevor sie das erste Jahr festschreibt.")
